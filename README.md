@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0239-sliding-window-maximum) |
 | [0455-assign-cookies](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0455-assign-cookies) |
 | [0473-matchsticks-to-square](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0473-matchsticks-to-square) |
+| [0494-target-sum](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0494-target-sum) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0860-lemonade-change](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0881-boats-to-save-people) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0032-longest-valid-parentheses) |
 | [0055-jump-game](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0055-jump-game) |
 | [0473-matchsticks-to-square](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0473-matchsticks-to-square) |
+| [0494-target-sum](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0494-target-sum) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 ## Backtracking
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0216-combination-sum-iii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0216-combination-sum-iii) |
 | [0301-remove-invalid-parentheses](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0301-remove-invalid-parentheses) |
 | [0473-matchsticks-to-square](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0473-matchsticks-to-square) |
+| [0494-target-sum](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0494-target-sum) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1096-brace-expansion-ii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/1096-brace-expansion-ii) |
 ## Bit Manipulation
@@ -230,4 +233,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0473-matchsticks-to-square](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0473-matchsticks-to-square) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0698-partition-to-k-equal-sum-subsets) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
