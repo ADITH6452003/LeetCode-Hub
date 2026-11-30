@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0056-merge-intervals) |
 | [0078-subsets](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0216-combination-sum-iii) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0216-combination-sum-iii) |
 | [0301-remove-invalid-parentheses](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0301-remove-invalid-parentheses) |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0032-longest-valid-parentheses) |
 | [0067-add-binary](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0067-add-binary) |
+| [0079-word-search](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0079-word-search) |
 | [0301-remove-invalid-parentheses](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0301-remove-invalid-parentheses) |
 | [0856-score-of-parentheses](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -168,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0079-word-search) |
 | [0547-number-of-provinces](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0547-number-of-provinces) |
 | [1254-number-of-closed-islands](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/1254-number-of-closed-islands) |
 ## Breadth-First Search
@@ -214,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0079-word-search) |
 | [1254-number-of-closed-islands](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/1254-number-of-closed-islands) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 ## Manacher
