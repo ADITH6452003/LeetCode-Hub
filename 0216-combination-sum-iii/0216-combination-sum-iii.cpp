@@ -1,7 +1,8 @@
 class Solution {
 public:
 void backtrack(vector<int>&nums,int idx,vector<int>&current,vector<vector<int>>&ans,int k,int n,int sum){
-    if(current.size() == k && sum == n){
+    if(current.size() == k){
+        if(sum == n)
         ans.push_back(current);
         return;
     }
