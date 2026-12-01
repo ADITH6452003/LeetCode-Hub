@@ -246,4 +246,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0494-target-sum) |
+## Database
+|  |
+| ------- |
+| [0181-employees-earning-more-than-their-managers](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0181-employees-earning-more-than-their-managers) |
 <!---LeetCode Topics End-->
