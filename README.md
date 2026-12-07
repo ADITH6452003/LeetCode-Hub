@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0084-largest-rectangle-in-histogram) |
+| [0088-merge-sorted-array](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0216-combination-sum-iii) |
 | [0239-sliding-window-maximum](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0239-sliding-window-maximum) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0005-longest-palindromic-substring) |
+| [0088-merge-sorted-array](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0088-merge-sorted-array) |
 | [0455-assign-cookies](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0881-boats-to-save-people) |
 ## Greedy
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0047-permutations-ii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0047-permutations-ii) |
 | [0056-merge-intervals](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0056-merge-intervals) |
+| [0088-merge-sorted-array](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0088-merge-sorted-array) |
 | [0455-assign-cookies](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0881-boats-to-save-people) |
 | [1096-brace-expansion-ii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/1096-brace-expansion-ii) |
