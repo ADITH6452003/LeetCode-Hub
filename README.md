@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0088-merge-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0151-reverse-words-in-a-string) |
+| [0392-is-subsequence](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0881-boats-to-save-people) |
 ## Greedy
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0032-longest-valid-parentheses) |
 | [0055-jump-game](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0055-jump-game) |
+| [0392-is-subsequence](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0392-is-subsequence) |
 | [0473-matchsticks-to-square](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0473-matchsticks-to-square) |
 | [0494-target-sum](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0494-target-sum) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0698-partition-to-k-equal-sum-subsets) |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0079-word-search) |
 | [0151-reverse-words-in-a-string](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0151-reverse-words-in-a-string) |
 | [0301-remove-invalid-parentheses](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0301-remove-invalid-parentheses) |
+| [0392-is-subsequence](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0392-is-subsequence) |
 | [0856-score-of-parentheses](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/1021-remove-outermost-parentheses) |
