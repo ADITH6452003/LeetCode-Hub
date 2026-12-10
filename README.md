@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0009-palindrome-number) |
 | [0067-add-binary](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0067-add-binary) |
 | [3525-find-x-value-of-array-ii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/3525-find-x-value-of-array-ii) |
 | [3536-maximum-product-of-two-digits](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/3536-maximum-product-of-two-digits) |
