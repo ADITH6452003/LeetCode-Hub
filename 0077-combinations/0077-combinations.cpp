@@ -1,13 +1,13 @@
 class Solution {
 public:
-void backtrack(vector<int>&nums,int idx,vector<int>&current,vector<vector<int>>&ans,int k){
-    if(current.size() == k){
+void backtrack(const vector<int>&nums,int target,vector<int>&current,vector<vector<int>>&ans,int idx){
+    if(current.size() == target){
         ans.push_back(current);
         return;
     }
     for(int i=idx;i<nums.size();i++){
         current.push_back(nums[i]);
-        backtrack(nums,i+1,current,ans,k);
+        backtrack(nums,target,current,ans,i+1);
         current.pop_back();
     }
 }
@@ -18,7 +18,7 @@ void backtrack(vector<int>&nums,int idx,vector<int>&current,vector<vector<int>>&
         }
         vector<int>current;
         vector<vector<int>>ans;
-        backtrack(nums,0,current,ans,k);
+        backtrack(nums,k,current,ans,0);
         return ans;
     }
 };
