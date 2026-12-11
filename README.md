@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0090-subsets-ii) |
 | [0169-majority-element](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0189-rotate-array) |
 | [0216-combination-sum-iii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0216-combination-sum-iii) |
 | [0239-sliding-window-maximum](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0239-sliding-window-maximum) |
 | [0455-assign-cookies](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0455-assign-cookies) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0088-merge-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0151-reverse-words-in-a-string) |
+| [0189-rotate-array](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0189-rotate-array) |
 | [0392-is-subsequence](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0881-boats-to-save-people) |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0009-palindrome-number) |
 | [0067-add-binary](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0067-add-binary) |
+| [0189-rotate-array](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0189-rotate-array) |
 | [3525-find-x-value-of-array-ii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/3525-find-x-value-of-array-ii) |
 | [3536-maximum-product-of-two-digits](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/3536-maximum-product-of-two-digits) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
